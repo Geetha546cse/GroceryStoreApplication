@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Store </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Grocery Store Application</h1>
+    </header>
+
+    <main>
+        <div class="product-container">
+            <div class="product" id="Biscuts">
+                <img src="biscuts.jpg" alt="Biscuts">
+                <h2>Biscuts</h2>
+                <p>Price: $10.00</p>
+                <button onclick="addToCart('Biscuts', 10)">Add to Cart</button>
+            </div>
+
+            <div class="product" id="dairy milk">
+                <img src="dairy milk.jpg" alt="Dairy Milk">
+                <h2>Dairy Milk</h2>
+                <p>Price: $100.00</p>
+                <button onclick="addToCart('Dairy Milk', 100)">Add to Cart</button>
+            </div>
+
+            <div class="product" id="Lays">
+                <img src="lays.jpg" alt="Lays">
+                <h2>Lays</h2>
+                <p>Price: $30</p>
+                <button onclick="addToCart('Lays', 30)">Add to Cart</button>
+            </div>
+            <div class="product" id="Boost">
+                <img src="boost.jpg" alt="Boost">
+                <h2>Boost</h2>
+                <p>Price: $150</p>
+                <button onclick="addToCart('Boost', 150)">Add to Cart</button>
+            </div>
+            <div class="product" id="Basmati Rice">
+                <img src="basmati rice.jpg" alt="Basmati Rice">
+                <h2>Basmati Rice</h2>
+                <p>Price: $920</p>
+                <button onclick="addToCart('Basmati Rice', 920)">Add to Cart</button>
+            </div>
+            <div class="product" id="Maggi">
+                <img src="maggi.jpg" alt="Maggi ">
+                <h2>Maggi </h2>
+                <p>Price: $40</p>
+                <button onclick="addToCart('Maggi ', 40)">Add to Cart</button>
+            </div>
+            <div class="product" id="Colgate">
+                <img src="colgate.jpg" alt="Colgate ">
+                <h2>Colgate</h2>
+                <p>Price: $45</p>
+                <button onclick="addToCart('Colgate ', 45)">Add to Cart</button>
+                <center><div class="product">
+                    <h3>discount</h3>
+                    <div class="discount-label">10% Off!</div>
+                    <p class="price">$50.00</p>
+                    <p class="discounted-price">$45.00</p>
+                </div></center>
+             </div>   
+                <div class="product" id="Cocount oil">
+                    <img src="cocount oil.jpg" alt="Cocount oil">
+                    <h2>Cocount</h2>
+                    <p>Price: $140</p>
+                    <button onclick="addToCart('Cocount oil ', 200)">Add to Cart</button>
+                    <center><div class="product">
+                        <h3>discount</h3>
+                        <div class="discount-label">30% Off!</div>
+                        <p class="price">$200.00</p>
+                        <p class="discounted-price">$140.00</p>
+                    </div></center>
+                
+            </div>        
+                   
+              <div class="product" id="Jam">
+            <img src="jam.jpg" alt="Jam">
+            <h2>Jam</h2>
+            <p>Price: $200</p>
+            <button onclick="addToCart('Jam ', 200)">Add to Cart</button>
+
+        </div>
+
+        <div class="cart">
+            <h2>Shopping Cart</h2>
+            <ul id="cart-items"></ul>
+            <p>Total: $<span id="total">0.00</span></p>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=0, initial-scale=1.0">
+    <title>Product Discount</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        
+        .price {
+            font-size:20px;
+            color: #333;
+            text-decoration: line-through;
+        }
+        .discounted-price {
+            font-size:20px;
+            color: #411cd4;
+        }
+        .discount-label {
+            background: #5cb85c;
+            color: rgb(166, 27, 27);
+            padding:10px;
+            border-radius:50px;
+            display: inline-block;
+            margin-bottom:0px;
+        }
+    </style>
+</head>
+<body>
+    
+</body>
+</html>
